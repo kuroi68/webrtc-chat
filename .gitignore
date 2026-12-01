@@ -3,10 +3,5 @@
 .LSOverride
 ._*
 
-*.exe
-*.out
-*.app
-*.bin
-*.dll
-*.so
-*.dylib
+bin/
+build/
